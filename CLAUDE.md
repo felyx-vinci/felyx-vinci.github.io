@@ -11,6 +11,10 @@ Chamar alguém pelo nome errado é ofensa. Vale para todos os Félix (GEM, FULL,
   - na voz dos áudios do WhatsApp: o nó Gemini TTS troca Felyx por Félix e Vinci por Víntchi nos workflows "Felyx — WhatsApp" e "Felyx — mandar áudio".
   - Página ou fluxo novo que fale precisa ter a mesma regra.
 
+## Casa 4D (ordem VINCI-CASA4D-2212, 26/12/2026)
+- O padrão do bot 4D e da planta interativa está em `CASA-4D.md` do repositório `jarvis-leandro`. Ler antes de mexer na Casa 4D, na voz dela ou nas cenas da planta.
+- Resumo: toda área tocável nas duas vistas abre o mesmo painel; um resolvedor só para texto e voz; sucesso só com leitura de retorno; simulação sempre identificada; nenhum aparelho inventado; cada casa com a própria planta.
+
 ## Outras regras
 - Segurança (câmeras, fechaduras, maçanetas, alarmes): só com API oficial do fabricante. Biblioteca não oficial nunca, porque está em jogo o nome, a marca e a reputação do Leandro.
 - Alerta de bebê ou de câmera: alarme alto e imagem da câmera na hora, sem conversa com o Félix.
